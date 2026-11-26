@@ -82,3 +82,13 @@ https://www.semanticscholar.org/paper/40696102d08bbf869f4fd7a34474d1e8a4149509
 Matched terms: +representative volume element, +rve, +spherical particle, +finite element, +homogenization
 
 > Representative volume element (RVE) based finite element method is employed to evaluate all the effective properties of electrostrictive composite. The attention is paid to designing the periodic boundary conditions to be applied to RVEs of electrostrictive study. The present study is conducted on particulate and fiber electrostrictive composites, in which electrostrictive ceramic (Pb(Mg1/3Nb2/3)O...
+
+
+## Run: 2026-11-26 14:44 UTC
+
+### INTEGRATED MULTISCALE COMPUTATIONAL MODELS OF ALUMINUM-BASED MATRIX NANOCOMPOSITES REINFORCED WITH CERAMIC PARTICLES (2025) — score: 4
+https://www.semanticscholar.org/paper/bef7ebabc7377c44718fb90a42a9e4a10cdf6659
+
+Matched terms: +representative volume element, +rve, +finite element, +volume fraction
+
+> Particle-reinforced aluminum matrix nanocomposites offer significant potential for advanced structural applications due to their enhanced stiffness, strength, and wear resistance. However, the simultaneous optimization of mechanical performance and damage tolerance remains a critical challenge, primarily due to the complex interplay between reinforcement content, particle morphology, spatial distr...
