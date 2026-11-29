@@ -92,3 +92,13 @@ https://www.semanticscholar.org/paper/bef7ebabc7377c44718fb90a42a9e4a10cdf6659
 Matched terms: +representative volume element, +rve, +finite element, +volume fraction
 
 > Particle-reinforced aluminum matrix nanocomposites offer significant potential for advanced structural applications due to their enhanced stiffness, strength, and wear resistance. However, the simultaneous optimization of mechanical performance and damage tolerance remains a critical challenge, primarily due to the complex interplay between reinforcement content, particle morphology, spatial distr...
+
+
+## Run: 2026-11-29 05:50 UTC
+
+### Comparative Micromechanical Analysis of Interfacial Transition Zone Effects on Stiffness and Thermal Conductivity in Cementitious Composites (2026) — score: 5
+https://www.semanticscholar.org/paper/713f9197a3d7d2c2cb46989532ebd90a51f497a3
+
+Matched terms: +spherical inclusion, +hashin-shtrikman, +mori-tanaka, +homogenization, +volume fraction
+
+> The prediction of the effective thermomechanical properties of heterogeneous composites is essential for the design and optimization of cement-based materials with improved durability and energy performance. In this study, a micromechanical framework based on Eshelby’s equivalent inclusion theory and the Mori-Tanaka homogenization scheme is proposed to jointly estimate the effective Young’s modulu...
